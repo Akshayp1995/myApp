@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>
+      Shopkeeper Dashboard
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="logout()">
+        <ion-icon slot="icon-only" name="log-out-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div *ngIf="myShop">
+    <h2>Welcome to {{ myShop.name }}</h2>
+    <p>Located at: {{ myShop.location }}</p>
+  </div>
+
+  <div *ngIf="!myShop">
+    <h2>Create Your Shop</h2>
+    <ion-item>
+      <ion-label position="floating">Shop Name</ion-label>
+      <ion-input [(ngModel)]="shop.name"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Location</ion-label>
+      <ion-input [(ngModel)]="shop.location"></ion-input>
+    </ion-item>
+    <ion-button expand="block" (click)="saveShop()">Save Shop</ion-button>
+  </div>
+</ion-content>

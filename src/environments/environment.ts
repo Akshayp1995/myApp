@@ -3,8 +3,19 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  firebaseConfig: {
+    apiKey: "AIzaSyB8bM4dqgViTN-Ph3rws5sa5Cyt6ohH2Is",
+    authDomain: "localstore-01.firebaseapp.com",
+    projectId: "localstore-01",
+    storageBucket: "localstore-01.appspot.com",
+    messagingSenderId: "335476706558",
+    appId: "1:335476706558:web:90462d348511aa78d529af",
+    measurementId: "G-7PQPFM5414"
+  }
 };
+
+
 
 /*
  * For easier debugging in development mode, you can import the following file
